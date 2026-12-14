@@ -8,31 +8,13 @@ for i in range(6):
     else:
         LinkedList.append([-1, -1])
 
-
 def IsEmpty():
-    LinkedList = []
-    FirstNode = -1
-    FirstEmpty = 0
-    for i in range(6):
-        if i < 5:
-            LinkedList.append([-1, i + 1])
-        else:
-            LinkedList.append([-1, -1])
     if FirstNode == -1:
         return True
     else:
         return False
 
-
 def IsFull():
-    LinkedList = []
-    FirstNode = -1
-    FirstEmpty = 0
-    for i in range(6):
-        if i < 5:
-            LinkedList.append([-1, i + 1])
-        else:
-            LinkedList.append([-1, -1])
     if FirstEmpty == -1:
         return True
     else:
@@ -41,14 +23,6 @@ def IsFull():
 
 # Exercise 2
 def Traverse():
-    LinkedList = []
-    FirstNode = -1
-    FirstEmpty = 0
-    for i in range(6):
-        if i < 5:
-            LinkedList.append([-1, i + 1])
-        else:
-            LinkedList.append([-1, -1])
     Items = []
     CurrentPointer = FirstNode
     while CurrentPointer != -1:
@@ -59,14 +33,6 @@ def Traverse():
 
 # Exercise 3
 def Search(Data):
-    LinkedList = []
-    FirstNode = -1
-    FirstEmpty = 0
-    for i in range(6):
-        if i < 5:
-            LinkedList.append([-1, i + 1])
-        else:
-            LinkedList.append([-1, -1])
     CurrentPointer = FirstNode
     while CurrentPointer != -1:
         if LinkedList[CurrentPointer][0] == Data:
@@ -74,16 +40,7 @@ def Search(Data):
         CurrentPointer = LinkedList[CurrentPointer][1]
     return -1
 
-
 def CountNodes():
-    LinkedList = []
-    FirstNode = -1
-    FirstEmpty = 0
-    for i in range(6):
-        if i < 5:
-            LinkedList.append([-1, i + 1])
-        else:
-            LinkedList.append([-1, -1])
     Count = 0
     CurrentPointer = FirstNode
     while CurrentPointer != -1:
@@ -94,15 +51,8 @@ def CountNodes():
 
 # Exercise 4
 def InsertFront(Data):
-    LinkedList = []
-    FirstNode = -1
-    FirstEmpty = 0
-    for i in range(6):
-        if i < 5:
-            LinkedList.append([-1, i + 1])
-        else:
-            LinkedList.append([-1, -1])
-    CurrentPointer = FirstNode
+    global FirstNode
+    global FirstEmpty
     if FirstEmpty == -1:
         return False
     NewNode = FirstEmpty
@@ -115,14 +65,8 @@ def InsertFront(Data):
 
 # Exercise 5
 def InsertEnd(Data):
-    LinkedList = []
-    FirstNode = -1
-    FirstEmpty = 0
-    for i in range(6):
-        if i < 5:
-            LinkedList.append([-1, i + 1])
-        else:
-            LinkedList.append([-1, -1])
+    global FirstNode
+    global FirstEmpty
     if FirstEmpty == -1:
         return False
     NewNode = FirstEmpty
